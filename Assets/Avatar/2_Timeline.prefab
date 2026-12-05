@@ -1,0 +1,1384 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &49906838193527759
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8076464977127560538}
+  - component: {fileID: 1754662568644595112}
+  m_Layer: 0
+  m_Name: Magica Capsule Collider (Bip001 Spine)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8076464977127560538
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 49906838193527759}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: -0, y: -0.006, z: 0}
+  m_LocalScale: {x: 1.3333333, y: 1.3333333, z: 1.3333331}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4378232256922754522}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
+--- !u!114 &1754662568644595112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 49906838193527759}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6f5338a96461264fb9a1132c8509672, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  center: {x: 0, y: 0, z: 0}
+  size: {x: 0.05, y: 0.05, z: 0.15}
+  symmetryMode: 0
+  symmetryTarget: {fileID: 0}
+  direction: 1
+  reverseDirection: 0
+  radiusSeparation: 0
+  alignedOnCenter: 1
+--- !u!1 &509265436869452822
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5469175914281737445}
+  - component: {fileID: 7876600243473669083}
+  m_Layer: 0
+  m_Name: Magica Capsule Collider (Bip001 Neck)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5469175914281737445
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 509265436869452822}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.000000018004314, y: -0.000000008580571, z: 0.61503536, w: 0.7884996}
+  m_LocalPosition: {x: -0.0276, y: -0.0068, z: -0}
+  m_LocalScale: {x: 1.3333333, y: 1.3333333, z: 1.3333331}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 252869041162424060}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 75.909}
+--- !u!114 &7876600243473669083
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 509265436869452822}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6f5338a96461264fb9a1132c8509672, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  center: {x: 0, y: 0, z: 0}
+  size: {x: 0.02, y: 0.05, z: 0.09}
+  symmetryMode: 0
+  symmetryTarget: {fileID: 0}
+  direction: 1
+  reverseDirection: 0
+  radiusSeparation: 0
+  alignedOnCenter: 1
+--- !u!1 &611723182030136214
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7634823624947580676}
+  - component: {fileID: 2732096955445217036}
+  m_Layer: 0
+  m_Name: Magica Capsule Collider (Bip001 L Forearm)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7634823624947580676
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 611723182030136214}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.0072448133, y: 0.0072448216, z: -0.70706964, w: 0.7070697}
+  m_LocalPosition: {x: -0.0899, y: 0.0054, z: -0.0051}
+  m_LocalScale: {x: 1.3333334, y: 1.333333, z: 1.3333331}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1414758173728985673}
+  m_LocalEulerAnglesHint: {x: 0, y: 1.174, z: -90}
+--- !u!114 &2732096955445217036
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 611723182030136214}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6f5338a96461264fb9a1132c8509672, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  center: {x: 0, y: 0, z: 0}
+  size: {x: 0.02, y: 0.015, z: 0.17}
+  symmetryMode: 1
+  symmetryTarget: {fileID: 0}
+  direction: 1
+  reverseDirection: 0
+  radiusSeparation: 1
+  alignedOnCenter: 1
+--- !u!1 &1636329996802363421
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8309271866462732028}
+  - component: {fileID: 5470544817206660766}
+  m_Layer: 0
+  m_Name: 2_Timeline
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8309271866462732028
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1636329996802363421}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.0011227, y: 3.678597, z: 72.10857}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 3654157861094409011}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!320 &5470544817206660766
+PlayableDirector:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1636329996802363421}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_PlayableAsset: {fileID: 11400000, guid: 77256ced20b4e004cbb3528471823cae, type: 2}
+  m_InitialState: 1
+  m_WrapMode: 2
+  m_DirectorUpdateMode: 1
+  m_InitialTime: 0
+  m_SceneBindings: []
+  m_ExposedReferences:
+    m_References: []
+--- !u!1 &1969490801445974704
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 201584322232699625}
+  - component: {fileID: 5609869798580222565}
+  m_Layer: 0
+  m_Name: Magica Capsule Collider (Bip001 L Thigh)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &201584322232699625
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1969490801445974704}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.00487979, y: 0.0048797918, z: 0.70708996, w: 0.70709}
+  m_LocalPosition: {x: -0.176, y: 0.009, z: 0.006}
+  m_LocalScale: {x: 1.333333, y: 1.3333331, z: 1.333333}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5112601057807912028}
+  m_LocalEulerAnglesHint: {x: 0, y: 0.791, z: 90}
+--- !u!114 &5609869798580222565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1969490801445974704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6f5338a96461264fb9a1132c8509672, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  center: {x: 0, y: 0, z: 0}
+  size: {x: 0.038, y: 0.053, z: 0.3}
+  symmetryMode: 1
+  symmetryTarget: {fileID: 0}
+  direction: 1
+  reverseDirection: 0
+  radiusSeparation: 1
+  alignedOnCenter: 1
+--- !u!1 &2336974387631421589
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2563443763426412547}
+  - component: {fileID: 4380996177135672211}
+  m_Layer: 0
+  m_Name: Magica Capsule Collider (Bip001 Spine2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2563443763426412547
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2336974387631421589}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: -0.045, y: 0.015, z: -0}
+  m_LocalScale: {x: 1.3333333, y: 1.3333333, z: 1.3333331}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2865193000555201449}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
+--- !u!114 &4380996177135672211
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2336974387631421589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6f5338a96461264fb9a1132c8509672, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  center: {x: 0, y: 0, z: 0}
+  size: {x: 0.05, y: 0.05, z: 0.16}
+  symmetryMode: 0
+  symmetryTarget: {fileID: 0}
+  direction: 1
+  reverseDirection: 0
+  radiusSeparation: 0
+  alignedOnCenter: 1
+--- !u!1 &2889968839164851749
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8694109986675916237}
+  - component: {fileID: 4669741683085469747}
+  m_Layer: 0
+  m_Name: Magica Capsule Collider (Bip001 Spine1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8694109986675916237
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2889968839164851749}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0.005, z: -0}
+  m_LocalScale: {x: 1.2797376, y: 1.2797376, z: 1.2797375}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7443768556491222242}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
+--- !u!114 &4669741683085469747
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2889968839164851749}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6f5338a96461264fb9a1132c8509672, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  center: {x: 0, y: 0, z: 0}
+  size: {x: 0.05, y: 0.05, z: 0.13}
+  symmetryMode: 0
+  symmetryTarget: {fileID: 0}
+  direction: 1
+  reverseDirection: 0
+  radiusSeparation: 0
+  alignedOnCenter: 1
+--- !u!1 &5592462530243859129
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1173702167210146657}
+  - component: {fileID: 2504078108802269438}
+  m_Layer: 0
+  m_Name: Magica Capsule Collider (Bip001 L UpperArm)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1173702167210146657
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5592462530243859129}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.016352383, y: -0.0205357, z: -0.67971855, w: 0.73300314}
+  m_LocalPosition: {x: -0.099, y: 0.012, z: 0.001}
+  m_LocalScale: {x: 1.3333331, y: 1.3333333, z: 1.3333335}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1591155608856633994}
+  m_LocalEulerAnglesHint: {x: -0.226, y: -3, z: -85.674}
+--- !u!114 &2504078108802269438
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5592462530243859129}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6f5338a96461264fb9a1132c8509672, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  center: {x: 0, y: 0, z: 0}
+  size: {x: 0.02, y: 0.05, z: 0.2}
+  symmetryMode: 1
+  symmetryTarget: {fileID: 0}
+  direction: 1
+  reverseDirection: 0
+  radiusSeparation: 0
+  alignedOnCenter: 1
+--- !u!1 &5783136929313369998
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6572240857356799733}
+  - component: {fileID: 5743094811605799658}
+  m_Layer: 0
+  m_Name: Magica Cloth_Hair
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6572240857356799733
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5783136929313369998}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 346887032878426029}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5743094811605799658
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5783136929313369998}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdbd3ce05f5b45942b56ede5c9b38364, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  serializeData:
+    clothType: 0
+    sourceRenderers:
+    - {fileID: 6239597457225045436}
+    meshWriteMode: 0
+    paintMode: 0
+    paintMaps: []
+    paintMapUvChannel: 0
+    rootBones: []
+    connectionMode: 0
+    rotationalInterpolation: 0.5
+    rootRotation: 0.5
+    updateMode: 10
+    disableMode: 0
+    animationPoseRatio: 0
+    reductionSetting:
+      simpleDistance: 0.001
+      shapeDistance: 0.001
+    customSkinningSetting:
+      enable: 0
+      skinningBones: []
+    normalAlignmentSetting:
+      alignmentMode: 0
+      adjustmentTransform: {fileID: 0}
+    cullingSettings:
+      cameraCullingMode: 30
+      cameraCullingMethod: 0
+      cameraCullingRenderers: []
+      distanceCullingLength:
+        value: 30
+        use: 0
+      distanceCullingFadeRatio: 0.2
+      distanceCullingReferenceObject: {fileID: 0}
+    normalAxis: 1
+    gravity: 5
+    gravityDirection:
+      x: 0
+      y: -1
+      z: 0
+    gravityFalloff: 0
+    stablizationTimeAfterReset: 0.1
+    blendWeight: 0.7
+    damping:
+      value: 0.1
+      useCurve: 0
+      curve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 1
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    radius:
+      value: 0.02
+      useCurve: 0
+      curve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 1
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    inertiaConstraint:
+      anchor: {fileID: 0}
+      anchorInertia: 0
+      worldInertia: 1
+      movementInertiaSmoothing: 0.4
+      movementSpeedLimit:
+        value: 5
+        use: 1
+      rotationSpeedLimit:
+        value: 720
+        use: 1
+      localInertia: 1
+      localMovementSpeedLimit:
+        value: 3
+        use: 1
+      localRotationSpeedLimit:
+        value: 360
+        use: 1
+      depthInertia: 0
+      centrifualAcceleration: 0
+      particleSpeedLimit:
+        value: 3
+        use: 1
+      teleportMode: 0
+      teleportDistance: 0.5
+      teleportRotation: 90
+    tetherConstraint:
+      distanceCompression: 0.4
+    distanceConstraint:
+      stiffness:
+        value: 1
+        useCurve: 0
+        curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: -0.5
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 0.5
+            inSlope: -0.5
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    triangleBendingConstraint:
+      stiffness: 1
+    angleRestorationConstraint:
+      useAngleRestoration: 1
+      stiffness:
+        value: 0.2
+        useCurve: 1
+        curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: -2.2791677
+            outSlope: -2.2791677
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.022117581
+          - serializedVersion: 3
+            time: 1
+            value: 0.10624391
+            inSlope: -0.400354
+            outSlope: -0.400354
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.036815047
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      velocityAttenuation: 0.8
+      gravityFalloff: 0.5
+    angleLimitConstraint:
+      useAngleLimit: 1
+      limitAngle:
+        value: 75
+        useCurve: 1
+        curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0.20166016
+            inSlope: 1.9016347
+            outSlope: 1.9016347
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0.037100457
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0.35740322
+            outSlope: 0.35740322
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0.039668918
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      stiffness: 0.3
+    motionConstraint:
+      useMaxDistance: 1
+      maxDistance:
+        value: 0.3
+        useCurve: 0
+        curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      useBackstop: 0
+      backstopRadius: 10
+      backstopDistance:
+        value: 0
+        useCurve: 0
+        curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      stiffness: 1
+    colliderCollisionConstraint:
+      mode: 1
+      friction: 0.05
+      colliderList:
+      - {fileID: 4380996177135672211}
+      - {fileID: 6501660366512563437}
+      - {fileID: 4669741683085469747}
+      - {fileID: 1754662568644595112}
+      - {fileID: 1809482916447988643}
+      - {fileID: 3927704493537272956}
+      - {fileID: 5609869798580222565}
+      - {fileID: 2732096955445217036}
+      - {fileID: 2504078108802269438}
+      - {fileID: 1207298754700819073}
+      - {fileID: 7876600243473669083}
+      collisionBones: []
+      limitDistance:
+        value: 0.05
+        useCurve: 0
+        curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+    selfCollisionConstraint:
+      selfMode: 0
+      surfaceThickness:
+        value: 0.005
+        useCurve: 0
+        curve:
+          serializedVersion: 2
+          m_Curve:
+          - serializedVersion: 3
+            time: 0
+            value: 0.5
+            inSlope: 0
+            outSlope: 0.5
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          - serializedVersion: 3
+            time: 1
+            value: 1
+            inSlope: 0.5
+            outSlope: 0
+            tangentMode: 0
+            weightedMode: 0
+            inWeight: 0
+            outWeight: 0
+          m_PreInfinity: 2
+          m_PostInfinity: 2
+          m_RotationOrder: 4
+      syncMode: 0
+      syncPartner: {fileID: 0}
+      clothMass: 0
+    wind:
+      influence: 0.2
+      frequency: 1
+      turbulence: 1
+      blend: 0.7
+      synchronization: 0.7
+      depthWeight: 0
+      movingWind: 0
+    springConstraint:
+      useSpring: 1
+      springPower: 0.06
+      limitDistance: 0.05
+      normalLimitRatio: 1
+      springNoise: 0
+  serializeData2:
+    initData:
+      initVersion: 0
+      localHash: 0
+      globalHash: 0
+      clothType: 0
+      clothTransformRecord:
+        transform: {fileID: 0}
+        localPosition: {x: 0, y: 0, z: 0}
+        localRotation: {x: 0, y: 0, z: 0, w: 0}
+        position: {x: 0, y: 0, z: 0}
+        rotation: {x: 0, y: 0, z: 0, w: 0}
+        scale: {x: 0, y: 0, z: 0}
+        localToWorldMatrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 0
+          e10: 0
+          e11: 0
+          e12: 0
+          e13: 0
+          e20: 0
+          e21: 0
+          e22: 0
+          e23: 0
+          e30: 0
+          e31: 0
+          e32: 0
+          e33: 0
+        worldToLocalMatrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 0
+          e10: 0
+          e11: 0
+          e12: 0
+          e13: 0
+          e20: 0
+          e21: 0
+          e22: 0
+          e23: 0
+          e30: 0
+          e31: 0
+          e32: 0
+          e33: 0
+      normalAdjustmentTransformRecord:
+        transform: {fileID: 0}
+        localPosition: {x: 0, y: 0, z: 0}
+        localRotation: {x: 0, y: 0, z: 0, w: 0}
+        position: {x: 0, y: 0, z: 0}
+        rotation: {x: 0, y: 0, z: 0, w: 0}
+        scale: {x: 0, y: 0, z: 0}
+        localToWorldMatrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 0
+          e10: 0
+          e11: 0
+          e12: 0
+          e13: 0
+          e20: 0
+          e21: 0
+          e22: 0
+          e23: 0
+          e30: 0
+          e31: 0
+          e32: 0
+          e33: 0
+        worldToLocalMatrix:
+          e00: 0
+          e01: 0
+          e02: 0
+          e03: 0
+          e10: 0
+          e11: 0
+          e12: 0
+          e13: 0
+          e20: 0
+          e21: 0
+          e22: 0
+          e23: 0
+          e30: 0
+          e31: 0
+          e32: 0
+          e33: 0
+      customSkinningBoneRecords: []
+      clothSetupDataList: []
+    selectionData:
+      positions: []
+      attributes: []
+      maxConnectionDistance: 0
+      userEdit: 0
+    preBuildData:
+      enabled: 0
+      buildId: fa504bec
+      preBuildScriptableObject: {fileID: 0}
+      uniquePreBuildData:
+        version: 0
+        buildResult:
+          result: 0
+          warning: 0
+        renderSetupDataList: []
+        proxyMesh:
+          transformData:
+            transformArray: []
+        renderMeshList: []
+  gizmoSerializeData:
+    always: 0
+    clothDebugSettings:
+      enable: 1
+      ztest: 0
+      position: 1
+      axis: 0
+      shape: 1
+      baseLine: 0
+      depth: 0
+      collider: 1
+      animatedPosition: 0
+      animatedAxis: 0
+      animatedShape: 0
+      inertiaCenter: 1
+      customSkinningBone: 1
+  animationPoseRatioProperty: 0
+  gravityProperty: 0
+  dampingProperty: 0
+  worldInertiaProperty: 0
+  localInertiaProperty: 0
+  windInfluenceProperty: 0
+  blendWeightProperty: 0
+--- !u!1 &6532956921738986852
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8691483160777679847}
+  - component: {fileID: 3927704493537272956}
+  m_Layer: 0
+  m_Name: Magica Capsule Collider (Bip001 L Calf)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8691483160777679847
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6532956921738986852}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.00000010105039, y: 0.00000015242976, z: 0.69590235, w: 0.7181365}
+  m_LocalPosition: {x: -0.207, y: 0.004, z: 0.005}
+  m_LocalScale: {x: 1.3333333, y: 1.3333331, z: 1.3333331}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7712602956429643202}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 88.198}
+--- !u!114 &3927704493537272956
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6532956921738986852}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6f5338a96461264fb9a1132c8509672, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  center: {x: 0, y: 0, z: 0}
+  size: {x: 0.017, y: 0.026, z: 0.38}
+  symmetryMode: 1
+  symmetryTarget: {fileID: 0}
+  direction: 1
+  reverseDirection: 0
+  radiusSeparation: 1
+  alignedOnCenter: 1
+--- !u!1 &9098388176415490824
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4029053844550681441}
+  - component: {fileID: 1207298754700819073}
+  m_Layer: 0
+  m_Name: Magica Capsule Collider (Bip001 L Clavicle)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4029053844550681441
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9098388176415490824}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.000000059604638, y: -0.000000058003927, z: 0.70710677, w: 0.7071068}
+  m_LocalPosition: {x: -0.0379, y: 0.0135, z: 0.0119}
+  m_LocalScale: {x: 1.3333334, y: 1.3333329, z: 1.3333331}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2287635333827005111}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
+--- !u!114 &1207298754700819073
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9098388176415490824}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6f5338a96461264fb9a1132c8509672, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  center: {x: 0, y: 0, z: 0}
+  size: {x: 0.02, y: 0.05, z: 0.09}
+  symmetryMode: 1
+  symmetryTarget: {fileID: 0}
+  direction: 1
+  reverseDirection: 0
+  radiusSeparation: 0
+  alignedOnCenter: 1
+--- !u!1 &9140585961607906696
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1151339594789600173}
+  - component: {fileID: 6501660366512563437}
+  m_Layer: 0
+  m_Name: Magica Capsule Collider (Bip001 Spine2) (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1151339594789600173
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9140585961607906696}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: -0.0867, y: -0.0323, z: -0}
+  m_LocalScale: {x: 1.3333333, y: 1.3333333, z: 1.3333331}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2865193000555201449}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
+--- !u!114 &6501660366512563437
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9140585961607906696}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6f5338a96461264fb9a1132c8509672, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  center: {x: 0, y: 0, z: 0}
+  size: {x: 0.05, y: 0.05, z: 0.16}
+  symmetryMode: 0
+  symmetryTarget: {fileID: 0}
+  direction: 1
+  reverseDirection: 0
+  radiusSeparation: 0
+  alignedOnCenter: 1
+--- !u!1001 &8949432913412719748
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8309271866462732028}
+    m_Modifications:
+    - target: {fileID: 1226466178962705098, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.035491936
+      objectReference: {fileID: 0}
+    - target: {fileID: 1226466178962705098, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.001253789
+      objectReference: {fileID: 0}
+    - target: {fileID: 1226466178962705098, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.03531454
+      objectReference: {fileID: 0}
+    - target: {fileID: 3225309276379384175, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.03551112
+      objectReference: {fileID: 0}
+    - target: {fileID: 3225309276379384175, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.0012554049
+      objectReference: {fileID: 0}
+    - target: {fileID: 3225309276379384175, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.03528927
+      objectReference: {fileID: 0}
+    - target: {fileID: 3230265946275667547, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.93985605
+      objectReference: {fileID: 0}
+    - target: {fileID: 3230265946275667547, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.12203119
+      objectReference: {fileID: 0}
+    - target: {fileID: 3230265946275667547, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.3188932
+      objectReference: {fileID: 0}
+    - target: {fileID: 3230265946275667547, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.009285362
+      objectReference: {fileID: 0}
+    - target: {fileID: 5359926790548947285, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: f085011655af6fe4083885bd8d7f9a76, type: 2}
+    - target: {fileID: 5497707045589187775, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_Name
+      value: rigging
+      objectReference: {fileID: 0}
+    - target: {fileID: 5596446846737065957, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.011379008
+      objectReference: {fileID: 0}
+    - target: {fileID: 5596446846737065957, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.00013440466
+      objectReference: {fileID: 0}
+    - target: {fileID: 5657903112306575287, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.1591227
+      objectReference: {fileID: 0}
+    - target: {fileID: 5657903112306575287, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.61759686
+      objectReference: {fileID: 0}
+    - target: {fileID: 5657903112306575287, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.010437012
+      objectReference: {fileID: 0}
+    - target: {fileID: 5657903112306575287, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5657903112306575287, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5657903112306575287, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5657903112306575287, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5657903112306575287, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5657903112306575287, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5657903112306575287, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6957598599195727525, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.4814577
+      objectReference: {fileID: 0}
+    - target: {fileID: 6957598599195727525, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.8451059
+      objectReference: {fileID: 0}
+    - target: {fileID: 6957598599195727525, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.5820673
+      objectReference: {fileID: 0}
+    - target: {fileID: 6957598599195727525, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 6957598599195727525, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 6957598599195727525, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6957598599195727525, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6957598599195727525, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: 7100107359687970450, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.011379042
+      objectReference: {fileID: 0}
+    - target: {fileID: 7100107359687970450, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.022840437
+      objectReference: {fileID: 0}
+    - target: {fileID: 7100107359687970450, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.00014405044
+      objectReference: {fileID: 0}
+    - target: {fileID: 8657067957894375717, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9398571
+      objectReference: {fileID: 0}
+    - target: {fileID: 8657067957894375717, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.12202528
+      objectReference: {fileID: 0}
+    - target: {fileID: 8657067957894375717, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.31889167
+      objectReference: {fileID: 0}
+    - target: {fileID: 8657067957894375717, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.00930383
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 8710707400326243113, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6572240857356799733}
+    - targetCorrespondingSourceObject: {fileID: 4233768764846033112, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 201584322232699625}
+    - targetCorrespondingSourceObject: {fileID: 1673771531575642438, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8691483160777679847}
+    - targetCorrespondingSourceObject: {fileID: 4679344311340243294, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8076464977127560538}
+    - targetCorrespondingSourceObject: {fileID: 1981392253234849894, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8694109986675916237}
+    - targetCorrespondingSourceObject: {fileID: 6625340457178154797, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2563443763426412547}
+    - targetCorrespondingSourceObject: {fileID: 6625340457178154797, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1151339594789600173}
+    - targetCorrespondingSourceObject: {fileID: 7173554599385861683, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4029053844550681441}
+    - targetCorrespondingSourceObject: {fileID: 7648851908226098702, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1173702167210146657}
+    - targetCorrespondingSourceObject: {fileID: 8039205442508150477, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7634823624947580676}
+    - targetCorrespondingSourceObject: {fileID: 9201024308603357816, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5469175914281737445}
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+--- !u!4 &252869041162424060 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 9201024308603357816, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+  m_PrefabInstance: {fileID: 8949432913412719748}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &346887032878426029 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8710707400326243113, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+  m_PrefabInstance: {fileID: 8949432913412719748}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1414758173728985673 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8039205442508150477, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+  m_PrefabInstance: {fileID: 8949432913412719748}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &1591155608856633994 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7648851908226098702, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+  m_PrefabInstance: {fileID: 8949432913412719748}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1809482916447988643 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7290860442247933735, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+  m_PrefabInstance: {fileID: 8949432913412719748}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6f5338a96461264fb9a1132c8509672, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!4 &2287635333827005111 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7173554599385861683, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+  m_PrefabInstance: {fileID: 8949432913412719748}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2865193000555201449 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6625340457178154797, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+  m_PrefabInstance: {fileID: 8949432913412719748}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3654157861094409011 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5657903112306575287, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+  m_PrefabInstance: {fileID: 8949432913412719748}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &4378232256922754522 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4679344311340243294, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+  m_PrefabInstance: {fileID: 8949432913412719748}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &5112601057807912028 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4233768764846033112, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+  m_PrefabInstance: {fileID: 8949432913412719748}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &6239597457225045436 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 3072938210850230584, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+  m_PrefabInstance: {fileID: 8949432913412719748}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7443768556491222242 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1981392253234849894, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+  m_PrefabInstance: {fileID: 8949432913412719748}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &7712602956429643202 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1673771531575642438, guid: 77bc7793c6acdbd4aad0560e2ec311b3, type: 3}
+  m_PrefabInstance: {fileID: 8949432913412719748}
+  m_PrefabAsset: {fileID: 0}
