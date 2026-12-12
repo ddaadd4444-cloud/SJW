@@ -2316,7 +2316,7 @@ GameObject:
   - component: {fileID: 6044635471193324936}
   - component: {fileID: 6270270775906630506}
   m_Layer: 0
-  m_Name: rigging
+  m_Name: Helena
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2355,7 +2355,7 @@ Animator:
   m_GameObject: {fileID: 5849600210957305472}
   m_Enabled: 1
   m_Avatar: {fileID: 9000000, guid: 720aadb0ea1a16b429c16d0c3af07371, type: 3}
-  m_Controller: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: f085011655af6fe4083885bd8d7f9a76, type: 2}
   m_CullingMode: 1
   m_UpdateMode: 0
   m_ApplyRootMotion: 1

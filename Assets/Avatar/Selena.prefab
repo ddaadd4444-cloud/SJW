@@ -3038,7 +3038,7 @@ GameObject:
   - component: {fileID: 4282684631994611432}
   - component: {fileID: 7938393509962895773}
   m_Layer: 0
-  m_Name: Selena_rigging
+  m_Name: Selena
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

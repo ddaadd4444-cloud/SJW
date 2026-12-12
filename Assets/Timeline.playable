@@ -152,8 +152,8 @@ MonoBehaviour:
   m_Name: AnimationPlayableAsset
   m_EditorClassIdentifier: 
   m_Clip: {fileID: -57091447260591672, guid: a39b52e7ee649c44d90430c38ba3df3f, type: 3}
-  m_Position: {x: 0.35, y: 3, z: 71.5}
-  m_EulerAngles: {x: 0, y: 180, z: 0}
+  m_Position: {x: 0, y: 0, z: 0}
+  m_EulerAngles: {x: 0, y: 0, z: 0}
   m_UseTrackMatchFields: 1
   m_MatchTargetFields: 63
   m_RemoveStartOffset: 1
@@ -330,7 +330,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bfda56da833e2384a9677cd3c976a436, type: 3}
-  m_Name: Selena_riggingTimeline
+  m_Name: Timeline
   m_EditorClassIdentifier: 
   m_Version: 0
   m_Tracks:
@@ -603,8 +603,8 @@ MonoBehaviour:
   m_Name: AnimationPlayableAsset
   m_EditorClassIdentifier: 
   m_Clip: {fileID: -8440379796921724307, guid: 1a566a4450e9806448bab2d7419de543, type: 3}
-  m_Position: {x: -0.35, y: 3.1, z: 71.500015}
-  m_EulerAngles: {x: 0, y: 180, z: 0}
+  m_Position: {x: 0, y: 0, z: 0}
+  m_EulerAngles: {x: 0, y: 0, z: 0}
   m_UseTrackMatchFields: 1
   m_MatchTargetFields: 63
   m_RemoveStartOffset: 1

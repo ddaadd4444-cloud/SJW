@@ -57,7 +57,7 @@ AnimatorController:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Selena_rigging
+  m_Name: Selena
   serializedVersion: 5
   m_AnimatorParameters: []
   m_AnimatorLayers:
