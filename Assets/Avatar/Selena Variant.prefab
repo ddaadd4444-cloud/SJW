@@ -409,7 +409,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   serializeData:
-    clothType: 0
+    clothType: 1
     sourceRenderers: []
     meshWriteMode: 0
     paintMode: 0
