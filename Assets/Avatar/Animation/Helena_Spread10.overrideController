@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Helena_Spread10
+  m_Controller: {fileID: 9100000, guid: f085011655af6fe4083885bd8d7f9a76, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -57091447260591672, guid: a39b52e7ee649c44d90430c38ba3df3f, type: 3}
+    m_OverrideClip: {fileID: 7400000, guid: 55d19da74432466468c643b8f9c4ede1, type: 2}
